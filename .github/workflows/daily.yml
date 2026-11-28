@@ -1,0 +1,93 @@
+name: VeBetter daily monitor
+on:
+  schedule:
+    - cron: '30 6 * * *'
+      timezone: Europe/Berlin
+    - cron: '15 8 * * *'
+      timezone: Europe/Berlin
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: whale-publication
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      needed: ${{ steps.check.outputs.needed }}
+    steps:
+      - id: check
+        env:
+          CRON: ${{ github.event.schedule }}
+          OWNER: ${{ github.repository_owner }}
+          REPO: ${{ github.event.repository.name }}
+        run: |
+          needed=true
+          if [ "$CRON" = '15 8 * * *' ]; then
+            url="https://${OWNER}.github.io/${REPO}/status.json?check=$GITHUB_RUN_ID"
+            if curl -fsSL --retry 2 --max-time 30 "$url" -o /tmp/status &&
+              jq -e --arg day "$(date -u +%F)" '.status=="ok" and (.last_success | startswith($day)) and (.blockchain_timestamp | startswith($day))' /tmp/status >/dev/null; then
+              needed=false
+            fi
+          fi
+          echo "needed=$needed" >> "$GITHUB_OUTPUT"
+  publish:
+    needs: check
+    if: needs.check.outputs.needed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Collect and validate
+        id: collect
+        run: |
+          for attempt in 1 2 3; do
+            if python3 publish.py && python3 validate.py; then exit 0; fi
+            git restore -- dist
+            git clean -fd -- dist
+            if [ "$attempt" -lt 3 ]; then sleep $((60 * attempt)); fi
+          done
+          python3 validate.py failure
+          echo "failed=true" >> "$GITHUB_OUTPUT"
+      - name: Preserve verified history and status
+        run: |
+          git config user.name whale-monitor
+          git config user.email whale-monitor@users.noreply.github.com
+          git add dist
+          git commit -m "Record monitor run $GITHUB_RUN_ID"
+          for wait in 0 15 45; do sleep "$wait"; git push && exit 0; done
+          exit 1
+      - name: Prepare public Pages release
+        run: |
+          mkdir _pages
+          cp dist/*.json dist/*.html dist/*.md dist/*.csv _pages/
+          base="https://github.com/$GITHUB_REPOSITORY"
+          rev=$(git rev-parse HEAD)
+          sed -i "s|href=\"source.zip\"|href=\"$base/archive/$rev.zip\"|;s|</nav>| · <a href=\"$base/tree/$rev/dist/history\">Blockarchiv</a></nav>|" _pages/index.html
+          echo "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$rev/dist/history/" > _pages/archive-base.txt
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _pages
+      - id: deploy
+        uses: actions/deploy-pages@v4
+      - name: Verify public release
+        env:
+          PAGE_URL: ${{ steps.deploy.outputs.page_url }}
+        run: |
+          for path in snapshot.json analysis.json summary.md snapshot.csv status.json; do
+            for delay in 0 10 30 60; do
+              sleep "$delay"
+              if curl -fsSL --retry 2 --max-time 60 "${PAGE_URL%/}/$path?run=$GITHUB_RUN_ID" -o /tmp/readback && cmp -s /tmp/readback "dist/$path"; then break; fi
+              if [ "$delay" = 60 ]; then exit 1; fi
+            done
+          done
+          test "${{ steps.collect.outputs.failed }}" != true
