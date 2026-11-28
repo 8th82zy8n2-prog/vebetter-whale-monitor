@@ -1,9 +1,9 @@
 name: VeBetter daily monitor
 on:
   schedule:
-    - cron: '30 6 * * *'
+    - cron: '* * * * *'
       timezone: Europe/Berlin
-    - cron: '15 8 * * *'
+    - cron: '* * * * *'
       timezone: Europe/Berlin
   workflow_dispatch:
 permissions:
