@@ -1,10 +1,10 @@
 {
-  "last_attempt": "2026-11-29T05:55:52.586665+00:00",
-  "last_success": "2026-11-29T05:55:52.586665+00:00",
+  "last_attempt": "2026-11-29T07:01:01.997954+00:00",
+  "last_success": "2026-11-29T07:01:01.997954+00:00",
   "status": "ok",
-  "block": 26539346,
-  "block_id": "0x0194f552667b43418305cf3392a9cb3a964568998a80994164e833f4945acc4b",
-  "blockchain_timestamp": "2026-11-29T04:24:50+00:00",
+  "block": 26539737,
+  "block_id": "0x0194f6d92a805c4ab0c8427bdbc2897699dd65099557572e62a89c2f30b1faf4",
+  "blockchain_timestamp": "2026-11-29T05:30:00+00:00",
   "quality": "On-chain verifiziert; Rangschranke aus \u00f6ffentlichem Index und Transfer-Abgleich",
   "addresses": 1000,
   "error": null
