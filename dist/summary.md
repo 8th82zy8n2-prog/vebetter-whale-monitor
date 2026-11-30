@@ -1,50 +1,47 @@
 # B3TR/VOT3 Whale Monitor
 
-Stand 2026-11-30T18:57:50+00:00 · Mainnet-Block 26553224 · 1000 Adressen
-0x01952b88be4468d6f675d5e368312c389b19af08382c71682e8a14aa2e7bbd46
+Stand 2026-11-30T19:58:00+00:00 · Mainnet-Block 26553585 · 1000 Adressen
+0x01952cf153b0ebd5ca8688d038d0f91a2a8d679004192a8792d5143f0832e192
 
 Hypothetischer Rang für 2.540.000 Token: 29.
-Top 50 / 100 / 1.000 als Anteil des wirtschaftlichen B3TR-Gesamtbestands: 54.31 % / 62.90 % / 88.95 %.
-Platz 1000: 39.521,06. Obergrenze außerhalb der Kandidaten: 35.095,62.
+Top 50 / 100 / 1.000 als Anteil des wirtschaftlichen B3TR-Gesamtbestands: 54.31 % / 62.89 % / 88.95 %.
+Platz 1000: 39.521,06. Obergrenze außerhalb der Kandidaten: 35.082,42.
 Die Rangschranke verwendet die öffentlich gemeldeten Token-Ränge unter der Annahme, dass ihre Indexstände im geprüften Zeitfenster liegen. Alle veröffentlichten Beträge stammen aus balanceOf am selben Block.
 
-## 1 Tage · Vergleichsblock 26544180
-Vereinigung beider Ranglisten
+## 1 Tage · Vergleichsblock 26544945
+Heutige Top-Adressen; historische Rangliste fehlt
 Größte Zunahmen
 - 0xf78fed79994f0c26d90809f6bf9a57c81a413f5b  1.879.741,99
-- 0x6bee7ddab6c99d5b2af0554eaea484ce18f52631  819.153,87
+- 0x6bee7ddab6c99d5b2af0554eaea484ce18f52631  833.051,52
 - 0x005a6d638e890159207c0ac1213c6c90ee7b5915  803.631,49
 Größte Abnahmen
 - 0x1c65c25fabe2fc1bcb82f253fa0c916a322f777c  -2.241.272,87
-- 0xf58988bddd1b0b9070aead5f41dcc6bb6ebdb1ce  -515.049,48
-- 0xe76f459e054dbf1f49e2e53d5c8b8e4975d73801  -502.741,62
-Top 50 · Eintritte 1 · Austritte 1 · Konzentration -0.197 Prozentpunkte
-Top 100 · Eintritte 1 · Austritte 1 · Konzentration -0.083 Prozentpunkte
-Top 1000 · Eintritte 21 · Austritte 21 · Konzentration -0.004 Prozentpunkte
+- 0xf58988bddd1b0b9070aead5f41dcc6bb6ebdb1ce  -537.258,71
+- 0x7c28ed975bb13def3d7027183e1faee1a6461a43  -206.861,51
 
-## 7 Tage · Vergleichsblock 26492757
+## 7 Tage · Vergleichsblock 26493118
 Heutige Top-Adressen; historische Rangliste fehlt
 Größte Zunahmen
 - 0x1c65c25fabe2fc1bcb82f253fa0c916a322f777c  2.758.727,13
-- 0xf78fed79994f0c26d90809f6bf9a57c81a413f5b  1.875.888,25
-- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  1.208.046,38
+- 0xf78fed79994f0c26d90809f6bf9a57c81a413f5b  1.875.838,42
+- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  1.242.314,49
 Größte Abnahmen
 - 0x311b1acfd5f1204eaf069f61fa402dae2e410ed8  -1.256.610,12
-- 0xf58988bddd1b0b9070aead5f41dcc6bb6ebdb1ce  -812.823,57
+- 0xf58988bddd1b0b9070aead5f41dcc6bb6ebdb1ce  -762.337,45
 - 0x111b456671a535e0031f7bfb3c824ea3e5860a9b  -333.050,00
 
-## 30 Tage · Vergleichsblock 26294058
+## 30 Tage · Vergleichsblock 26294419
 Heutige Top-Adressen; historische Rangliste fehlt
 Größte Zunahmen
 - 0x8c935f0f09e1fb0c4a1f71e2efca1b8e04cb3f56  2.780.218,80
 - 0x1c65c25fabe2fc1bcb82f253fa0c916a322f777c  2.758.727,13
 - 0xd5903bcc66e439c753e525f8af2fec7be2429593  2.467.683,28
 Größte Abnahmen
-- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  -2.593.354,07
-- 0x9a107a75cff525b033a3e53cadafe3d193b570ec  -2.307.184,75
+- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  -2.596.546,42
+- 0x9a107a75cff525b033a3e53cadafe3d193b570ec  -2.306.963,25
 - 0x311b1acfd5f1204eaf069f61fa402dae2e410ed8  -1.646.610,12
 
-## 90 Tage · Vergleichsblock 25775706
+## 90 Tage · Vergleichsblock 25776067
 Heutige Top-Adressen; historische Rangliste fehlt
 Größte Zunahmen
 - 0xd5903bcc66e439c753e525f8af2fec7be2429593  6.214.096,68
@@ -52,7 +49,7 @@ Größte Zunahmen
 - 0xf78fed79994f0c26d90809f6bf9a57c81a413f5b  2.815.408,88
 Größte Abnahmen
 - 0xb787c2c32f72ece0948930db49211147dfeb81f3  -3.618.633,67
-- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  -2.413.384,14
+- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  -2.452.621,11
 - 0x311b1acfd5f1204eaf069f61fa402dae2e410ed8  -1.671.091,56
 
 B3TR/VOT3-Konversion · 2.717.702,98 VOT3 · 0xe7409136b0085d2f5f4adba0849f01330ee2a85b4da878bb645cbdc715e3a099 · Clause 1
