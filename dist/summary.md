@@ -1,7 +1,7 @@
 # B3TR/VOT3 Whale Monitor
 
-Stand 2026-12-09T17:18:30+00:00 · Mainnet-Block 26630378 · 1000 Adressen
-0x019658eaab3478ecea15ee42fa08694c966d8cc960f73693505df6135a120a5d
+Stand 2026-12-09T17:20:00+00:00 · Mainnet-Block 26630387 · 1000 Adressen
+0x019658f374d1cd67da3195b9e7b2b01641f444596e9b2195c30bd7bf639998fe
 
 Hypothetischer Rang für 2.540.000 Token: 29.
 Top 50 / 100 / 1.000 als Anteil des wirtschaftlichen B3TR-Gesamtbestands: 54.01 % / 62.88 % / 88.99 %.
@@ -36,7 +36,7 @@ Top 50 · Eintritte 2 · Austritte 2 · Konzentration -0.335 Prozentpunkte
 Top 100 · Eintritte 2 · Austritte 2 · Konzentration -0.035 Prozentpunkte
 Top 1000 · Eintritte 24 · Austritte 24 · Konzentration +0.071 Prozentpunkte
 
-## 30 Tage · Vergleichsblock 26371204
+## 30 Tage · Vergleichsblock 26371213
 Heutige Top-Adressen; historische Rangliste fehlt
 Größte Zunahmen
 - 0x8c935f0f09e1fb0c4a1f71e2efca1b8e04cb3f56  2.780.219,64
@@ -47,7 +47,7 @@ Größte Abnahmen
 - 0x9a107a75cff525b033a3e53cadafe3d193b570ec  -2.435.027,84
 - 0x111b456671a535e0031f7bfb3c824ea3e5860a9b  -870.035,00
 
-## 90 Tage · Vergleichsblock 25852851
+## 90 Tage · Vergleichsblock 25852860
 Heutige Top-Adressen; historische Rangliste fehlt
 Größte Zunahmen
 - 0xd5903bcc66e439c753e525f8af2fec7be2429593  6.307.725,86
