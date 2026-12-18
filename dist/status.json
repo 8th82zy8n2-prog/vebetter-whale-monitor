@@ -1,11 +1,11 @@
 {
-  "last_attempt": "2026-12-18T22:32:52.596519+00:00",
-  "last_success": "2026-12-18T20:30:59.109882+00:00",
-  "status": "failed",
-  "block": 26708743,
-  "block_id": "0x01978b07f4d36c0c3033366ed66b40511cf83eccfeba8d1e4bf36e610bcfa4e0",
-  "blockchain_timestamp": "2026-12-18T18:59:50+00:00",
+  "last_attempt": "2026-12-18T23:04:26.198589+00:00",
+  "last_success": "2026-12-18T23:04:26.198589+00:00",
+  "status": "ok",
+  "block": 26709667,
+  "block_id": "0x01978ea3476904c943f4dec055932734fd4959850c91ae109526ae1e43592c12",
+  "blockchain_timestamp": "2026-12-18T21:33:50+00:00",
   "quality": "On-chain verifiziert; Rangschranke aus \u00f6ffentlichem Index und Transfer-Abgleich",
   "addresses": 1000,
-  "error": "Collection or validation failed after three attempts. See Actions run log."
+  "error": null
 }
