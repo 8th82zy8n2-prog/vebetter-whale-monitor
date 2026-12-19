@@ -1,11 +1,11 @@
 {
-  "last_attempt": "2026-12-19T03:11:18.884725+00:00",
+  "last_attempt": "2026-12-19T03:58:44.806247+00:00",
   "last_success": "2026-12-19T03:11:18.884725+00:00",
-  "status": "ok",
+  "status": "failed",
   "block": 26711150,
   "block_id": "0x0197946ea31179d862d6598858388fb0c667f5214d941f5c22de07d17e6bfaf4",
   "blockchain_timestamp": "2026-12-19T01:41:00+00:00",
   "quality": "On-chain verifiziert; Rangschranke aus \u00f6ffentlichem Index und Transfer-Abgleich",
   "addresses": 1000,
-  "error": null
+  "error": "Collection or validation failed after three attempts. See Actions run log."
 }
