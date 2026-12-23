@@ -1,14 +1,14 @@
 # B3TR/VOT3 Whale Monitor
 
-Stand 2026-12-23T09:01:10+00:00 · Mainnet-Block 26748351 · 1000 Adressen
-0x019825bf2aa2e7a4769f2f0144ddde4a96908ea2ec9173387a3fc4791cbd2b07
+Stand 2026-12-23T09:55:50+00:00 · Mainnet-Block 26748679 · 1000 Adressen
+0x0198270729309f9d3b645ddd90de9517afbfae05343e9a85084dd04f089623f3
 
 Hypothetischer Rang für 2.540.000 Token: 27.
 Top 50 / 100 / 1.000 als Anteil des wirtschaftlichen B3TR-Gesamtbestands: 53.21 % / 62.13 % / 88.94 %.
-Platz 1000: 41.432,80. Obergrenze außerhalb der Kandidaten: 35.295,18.
+Platz 1000: 41.432,80. Obergrenze außerhalb der Kandidaten: 35.281,25.
 Die Rangschranke verwendet die öffentlich gemeldeten Token-Ränge unter der Annahme, dass ihre Indexstände im geprüften Zeitfenster liegen. Alle veröffentlichten Beträge stammen aus balanceOf am selben Block.
 
-## 1 Tage · Vergleichsblock 26739706
+## 1 Tage · Vergleichsblock 26739983
 Vereinigung beider Ranglisten
 Größte Zunahmen
 - 0x2b25881f670163866a665acde8ed000bf3a337e3  186.298,35
@@ -16,13 +16,13 @@ Größte Zunahmen
 - 0x1afd43b4ec7c91ce67ee79496d47838120fd8b9b  91.151,78
 Größte Abnahmen
 - 0xd012ab03f33038b313ce9ce930235315bdf9d093  -376.104,19
-- 0xf58988bddd1b0b9070aead5f41dcc6bb6ebdb1ce  -207.181,48
+- 0xf58988bddd1b0b9070aead5f41dcc6bb6ebdb1ce  -206.983,42
 - 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  -114.097,38
-Top 50 · Eintritte 0 · Austritte 0 · Konzentration -0.024 Prozentpunkte
+Top 50 · Eintritte 0 · Austritte 0 · Konzentration -0.023 Prozentpunkte
 Top 100 · Eintritte 1 · Austritte 1 · Konzentration -0.020 Prozentpunkte
 Top 1000 · Eintritte 4 · Austritte 4 · Konzentration -0.055 Prozentpunkte
 
-## 7 Tage · Vergleichsblock 26687607
+## 7 Tage · Vergleichsblock 26688255
 Vereinigung beider Ranglisten
 Größte Zunahmen
 - 0xd5903bcc66e439c753e525f8af2fec7be2429593  2.238.179,37
@@ -30,24 +30,24 @@ Größte Zunahmen
 - 0x7f94c17a24d4a6b131e71cd8aea3ad43196497fa  439.131,87
 Größte Abnahmen
 - 0xfb2773226078dce41d405ed0b191bb3a3e36f6db  -998.740,37
-- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  -961.410,89
+- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  -971.187,25
 - 0x54187b7540bf1fefb761358e26e82d7e3fe3bec1  -760.799,93
-Top 50 · Eintritte 1 · Austritte 1 · Konzentration -0.132 Prozentpunkte
+Top 50 · Eintritte 1 · Austritte 1 · Konzentration -0.133 Prozentpunkte
 Top 100 · Eintritte 3 · Austritte 3 · Konzentration -0.246 Prozentpunkte
-Top 1000 · Eintritte 32 · Austritte 32 · Konzentration -0.044 Prozentpunkte
+Top 1000 · Eintritte 32 · Austritte 32 · Konzentration -0.056 Prozentpunkte
 
-## 30 Tage · Vergleichsblock 26489177
+## 30 Tage · Vergleichsblock 26489505
 Heutige Top-Adressen; historische Rangliste fehlt
 Größte Zunahmen
 - 0xd5903bcc66e439c753e525f8af2fec7be2429593  4.989.301,89
 - 0xabc2eed887fab54c4b572152ead654b7f2f5b96f  4.812.942,11
-- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  4.560.740,97
+- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  4.517.215,39
 Größte Abnahmen
-- 0x9a107a75cff525b033a3e53cadafe3d193b570ec  -787.806,80
+- 0x9a107a75cff525b033a3e53cadafe3d193b570ec  -796.716,74
 - 0xa5e9627968a55cc6faa129cfc80c493b94b02684  -762.351,46
-- 0x1237d8870797ed566806af0142ef4330160f8671  -537.727,50
+- 0x1237d8870797ed566806af0142ef4330160f8671  -542.356,02
 
-## 90 Tage · Vergleichsblock 25970804
+## 90 Tage · Vergleichsblock 25971132
 Heutige Top-Adressen; historische Rangliste fehlt
 Größte Zunahmen
 - 0xd5903bcc66e439c753e525f8af2fec7be2429593  9.218.064,68
@@ -55,7 +55,7 @@ Größte Zunahmen
 - 0xabc2eed887fab54c4b572152ead654b7f2f5b96f  4.812.972,11
 Größte Abnahmen
 - 0xb787c2c32f72ece0948930db49211147dfeb81f3  -4.764.749,99
-- 0x9a107a75cff525b033a3e53cadafe3d193b570ec  -2.268.383,50
+- 0x9a107a75cff525b033a3e53cadafe3d193b570ec  -2.268.429,42
 - 0xa5e9627968a55cc6faa129cfc80c493b94b02684  -755.915,12
 
 Token-Transfer · 186.298,35 B3TR · 0x934b1e9155a5881e408d1ab2707d038fc347e8a26ededf844e784cf79ead8059 · Clause 2
