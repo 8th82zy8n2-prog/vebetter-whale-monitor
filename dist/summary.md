@@ -1,28 +1,28 @@
 # B3TR/VOT3 Whale Monitor
 
-Stand 2026-12-24T09:19:00+00:00 · Mainnet-Block 26757098 · 1000 Adressen
-0x019847eaff1255dea1332bf7885b0201ecfca55d29adb325ce3b84eb844ad001
+Stand 2026-12-24T10:12:20+00:00 · Mainnet-Block 26757418 · 1000 Adressen
+0x0198492a1a1d6780f2e129c27bf635f28f97d6dbdc31fb82a068bd161d29010a
 
 Hypothetischer Rang für 2.540.000 Token: 27.
 Top 50 / 100 / 1.000 als Anteil des wirtschaftlichen B3TR-Gesamtbestands: 53.16 % / 62.08 % / 88.95 %.
-Platz 1000: 41.528,82. Obergrenze außerhalb der Kandidaten: 38.664,36.
+Platz 1000: 41.528,82. Obergrenze außerhalb der Kandidaten: 35.392,23.
 Die Rangschranke verwendet die öffentlich gemeldeten Token-Ränge unter der Annahme, dass ihre Indexstände im geprüften Zeitfenster liegen. Alle veröffentlichten Beträge stammen aus balanceOf am selben Block.
 
-## 1 Tage · Vergleichsblock 26748351
+## 1 Tage · Vergleichsblock 26748679
 Vereinigung beider Ranglisten
 Größte Zunahmen
-- 0xccae44940b1ed6b7df321714dd36f7f82911b72c  381.245,34
+- 0xccae44940b1ed6b7df321714dd36f7f82911b72c  382.314,94
 - 0xaaf2b2baf8dbccaebdf4a2b06771896325c88166  87.759,37
 - 0x2bfca3ca17afaab14a0eef902b9b8b5d3aec123d  59.021,90
 Größte Abnahmen
 - 0x32536b7121ff6fd388b94809d7e7d93cebb43240  -266.354,54
-- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  -109.212,87
-- 0x6bee7ddab6c99d5b2af0554eaea484ce18f52631  -92.194,93
-Top 50 · Eintritte 0 · Austritte 0 · Konzentration -0.051 Prozentpunkte
-Top 100 · Eintritte 0 · Austritte 0 · Konzentration -0.051 Prozentpunkte
+- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  -95.212,87
+- 0x6bee7ddab6c99d5b2af0554eaea484ce18f52631  -90.992,19
+Top 50 · Eintritte 0 · Austritte 0 · Konzentration -0.048 Prozentpunkte
+Top 100 · Eintritte 0 · Austritte 0 · Konzentration -0.048 Prozentpunkte
 Top 1000 · Eintritte 2 · Austritte 2 · Konzentration +0.008 Prozentpunkte
 
-## 7 Tage · Vergleichsblock 26696220
+## 7 Tage · Vergleichsblock 26697022
 Vereinigung beider Ranglisten
 Größte Zunahmen
 - 0xd5903bcc66e439c753e525f8af2fec7be2429593  2.223.179,37
@@ -30,24 +30,24 @@ Größte Zunahmen
 - 0x7f94c17a24d4a6b131e71cd8aea3ad43196497fa  439.131,87
 Größte Abnahmen
 - 0xfb2773226078dce41d405ed0b191bb3a3e36f6db  -998.951,12
-- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  -909.721,17
+- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  -858.245,43
 - 0x54187b7540bf1fefb761358e26e82d7e3fe3bec1  -760.799,93
-Top 50 · Eintritte 1 · Austritte 1 · Konzentration -0.123 Prozentpunkte
-Top 100 · Eintritte 3 · Austritte 3 · Konzentration -0.235 Prozentpunkte
-Top 1000 · Eintritte 32 · Austritte 32 · Konzentration -0.022 Prozentpunkte
+Top 50 · Eintritte 1 · Austritte 1 · Konzentration -0.112 Prozentpunkte
+Top 100 · Eintritte 3 · Austritte 3 · Konzentration -0.224 Prozentpunkte
+Top 1000 · Eintritte 31 · Austritte 31 · Konzentration -0.013 Prozentpunkte
 
-## 30 Tage · Vergleichsblock 26497921
+## 30 Tage · Vergleichsblock 26498241
 Heutige Top-Adressen; historische Rangliste fehlt
 Größte Zunahmen
 - 0xd5903bcc66e439c753e525f8af2fec7be2429593  4.974.301,89
 - 0xabc2eed887fab54c4b572152ead654b7f2f5b96f  4.812.942,11
 - 0xf78fed79994f0c26d90809f6bf9a57c81a413f5b  4.078.735,12
 Größte Abnahmen
-- 0xf58988bddd1b0b9070aead5f41dcc6bb6ebdb1ce  -1.741.875,30
+- 0xf58988bddd1b0b9070aead5f41dcc6bb6ebdb1ce  -1.874.877,21
+- 0x9a107a75cff525b033a3e53cadafe3d193b570ec  -783.680,28
 - 0xa5e9627968a55cc6faa129cfc80c493b94b02684  -762.351,46
-- 0x9a107a75cff525b033a3e53cadafe3d193b570ec  -732.331,28
 
-## 90 Tage · Vergleichsblock 25979551
+## 90 Tage · Vergleichsblock 25979871
 Heutige Top-Adressen; historische Rangliste fehlt
 Größte Zunahmen
 - 0xd5903bcc66e439c753e525f8af2fec7be2429593  9.213.064,68
@@ -55,7 +55,7 @@ Größte Zunahmen
 - 0xabc2eed887fab54c4b572152ead654b7f2f5b96f  4.812.972,11
 Größte Abnahmen
 - 0xb787c2c32f72ece0948930db49211147dfeb81f3  -4.765.310,56
-- 0x9a107a75cff525b033a3e53cadafe3d193b570ec  -2.053.499,00
+- 0x9a107a75cff525b033a3e53cadafe3d193b570ec  -2.065.793,16
 - 0xa5e9627968a55cc6faa129cfc80c493b94b02684  -755.915,12
 
 Token-Transfer · 265.854,54 B3TR · 0xab4d52e9dedad1cdc4c8633cd06ff455f9c3db65a6748448676877f372af00e2 · Clause 0
