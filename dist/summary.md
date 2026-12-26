@@ -1,28 +1,28 @@
 # B3TR/VOT3 Whale Monitor
 
-Stand 2026-12-26T01:45:50+00:00 · Mainnet-Block 26771659 · 1000 Adressen
-0x019880cba54be255349dcae48a88407dff8a451d66af6afa8c7ed32a65010d6e
+Stand 2026-12-26T02:47:30+00:00 · Mainnet-Block 26772029 · 1000 Adressen
+0x0198823d6541ab3399519338538b52a69f80169935154708fe8bb89cea324a74
 
 Hypothetischer Rang für 2.540.000 Token: 27.
 Top 50 / 100 / 1.000 als Anteil des wirtschaftlichen B3TR-Gesamtbestands: 52.88 % / 61.91 % / 88.89 %.
-Platz 1000: 41.642,75. Obergrenze außerhalb der Kandidaten: 36.658,18.
+Platz 1000: 41.642,75. Obergrenze außerhalb der Kandidaten: 35.933,34.
 Die Rangschranke verwendet die öffentlich gemeldeten Token-Ränge unter der Annahme, dass ihre Indexstände im geprüften Zeitfenster liegen. Alle veröffentlichten Beträge stammen aus balanceOf am selben Block.
 
-## 1 Tage · Vergleichsblock 26763131
+## 1 Tage · Vergleichsblock 26763511
 Vereinigung beider Ranglisten
 Größte Zunahmen
-- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  400.436,26
+- 0xe4a763c9e9dc998d410ab998f994aa3a0c293e58  403.302,04
 - 0x7c28ed975bb13def3d7027183e1faee1a6461a43  341.386,07
 - 0xfb2773226078dce41d405ed0b191bb3a3e36f6db  212.012,05
 Größte Abnahmen
-- 0x6bee7ddab6c99d5b2af0554eaea484ce18f52631  -1.090.779,85
-- 0xf58988bddd1b0b9070aead5f41dcc6bb6ebdb1ce  -128.303,58
-- 0x8513f9d103b08aeb1c22dfbaf85be8ed4350af4c  -55.600,00
+- 0x6bee7ddab6c99d5b2af0554eaea484ce18f52631  -1.090.760,28
+- 0xf58988bddd1b0b9070aead5f41dcc6bb6ebdb1ce  -127.600,69
+- 0x8513f9d103b08aeb1c22dfbaf85be8ed4350af4c  -55.589,04
 Top 50 · Eintritte 0 · Austritte 0 · Konzentration -0.130 Prozentpunkte
-Top 100 · Eintritte 0 · Austritte 0 · Konzentration -0.084 Prozentpunkte
-Top 1000 · Eintritte 3 · Austritte 3 · Konzentration -0.026 Prozentpunkte
+Top 100 · Eintritte 0 · Austritte 0 · Konzentration -0.083 Prozentpunkte
+Top 1000 · Eintritte 4 · Austritte 4 · Konzentration -0.024 Prozentpunkte
 
-## 7 Tage · Vergleichsblock 26711150
+## 7 Tage · Vergleichsblock 26711903
 Vereinigung beider Ranglisten
 Größte Zunahmen
 - 0xd5903bcc66e439c753e525f8af2fec7be2429593  2.298.179,37
@@ -31,30 +31,30 @@ Größte Zunahmen
 Größte Abnahmen
 - 0xabc2eed887fab54c4b572152ead654b7f2f5b96f  -1.000.000,00
 - 0xfb2773226078dce41d405ed0b191bb3a3e36f6db  -787.673,79
-- 0x6bee7ddab6c99d5b2af0554eaea484ce18f52631  -764.244,05
-Top 50 · Eintritte 1 · Austritte 1 · Konzentration -0.302 Prozentpunkte
-Top 100 · Eintritte 2 · Austritte 2 · Konzentration -0.283 Prozentpunkte
-Top 1000 · Eintritte 26 · Austritte 26 · Konzentration -0.044 Prozentpunkte
+- 0x54187b7540bf1fefb761358e26e82d7e3fe3bec1  -760.799,93
+Top 50 · Eintritte 1 · Austritte 1 · Konzentration -0.303 Prozentpunkte
+Top 100 · Eintritte 2 · Austritte 2 · Konzentration -0.284 Prozentpunkte
+Top 1000 · Eintritte 25 · Austritte 25 · Konzentration -0.050 Prozentpunkte
 
-## 30 Tage · Vergleichsblock 26512472
+## 30 Tage · Vergleichsblock 26512842
 Heutige Top-Adressen; historische Rangliste fehlt
 Größte Zunahmen
 - 0xd5903bcc66e439c753e525f8af2fec7be2429593  5.049.301,89
-- 0xf78fed79994f0c26d90809f6bf9a57c81a413f5b  4.078.227,16
+- 0xf78fed79994f0c26d90809f6bf9a57c81a413f5b  4.078.189,82
 - 0xabc2eed887fab54c4b572152ead654b7f2f5b96f  3.812.912,11
 Größte Abnahmen
 - 0x1c65c25fabe2fc1bcb82f253fa0c916a322f777c  -2.548.524,49
-- 0xf58988bddd1b0b9070aead5f41dcc6bb6ebdb1ce  -2.134.707,21
-- 0x6bee7ddab6c99d5b2af0554eaea484ce18f52631  -960.064,97
+- 0xf58988bddd1b0b9070aead5f41dcc6bb6ebdb1ce  -2.133.828,51
+- 0x6bee7ddab6c99d5b2af0554eaea484ce18f52631  -959.227,77
 
-## 90 Tage · Vergleichsblock 25994112
+## 90 Tage · Vergleichsblock 25994482
 Heutige Top-Adressen; historische Rangliste fehlt
 Größte Zunahmen
 - 0xd5903bcc66e439c753e525f8af2fec7be2429593  9.280.563,48
 - 0xf78fed79994f0c26d90809f6bf9a57c81a413f5b  5.018.847,26
 - 0xabc2eed887fab54c4b572152ead654b7f2f5b96f  3.812.972,11
 Größte Abnahmen
-- 0xb787c2c32f72ece0948930db49211147dfeb81f3  -2.950.400,98
+- 0xb787c2c32f72ece0948930db49211147dfeb81f3  -2.950.385,42
 - 0x9a107a75cff525b033a3e53cadafe3d193b570ec  -2.048.999,56
 - 0xa5e9627968a55cc6faa129cfc80c493b94b02684  -755.915,12
 
